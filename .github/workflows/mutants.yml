@@ -32,7 +32,7 @@ jobs:
       - run: |
           # shellcheck disable=SC2086 # one package per word
           sudo apt-get update && sudo apt-get install -y $GUI_LINUX_DEPS
-      - uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f # v2
+      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2
         with:
           tool: cargo-mutants@27.1.0
       - name: Mutants of the changed lines
